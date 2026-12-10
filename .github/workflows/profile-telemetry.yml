@@ -1,0 +1,86 @@
+# Generates the live stats cards and the contribution snake for the profile README.
+# Everything is rendered inside this repo, so the README never depends on a
+# public card server that can go down or get rate-limited.
+#
+# Optional: add a classic PAT with `read:user` + `repo` scopes as the secret
+# PROFILE_PAT to include private contributions. Without it, public data is used.
+
+name: profile-telemetry
+
+on:
+  schedule:
+    - cron: "37 */6 * * *" # every 6 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-telemetry.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-telemetry
+  cancel-in-progress: true
+
+env:
+  # dark red / black palette (hex without #)
+  BG: "0B090A"
+  BORDER: "3D0A0F"
+  TITLE: "E5383B"
+  TEXT: "D3D3D3"
+  ICON: "BA181B"
+  RING: "E5383B"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: >-
+            username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&rank_icon=percentile&bg_color=${{ env.BG }}&title_color=${{ env.TITLE }}&text_color=${{ env.TEXT }}&icon_color=${{ env.ICON }}&ring_color=${{ env.RING }}&border_color=${{ env.BORDER }}&border_radius=12
+          path: profile/stats.svg
+          token: ${{ secrets.PROFILE_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: >-
+            username=${{ github.repository_owner }}&layout=compact&langs_count=8&card_width=1000&bg_color=${{ env.BG }}&title_color=${{ env.TITLE }}&text_color=${{ env.TEXT }}&border_color=${{ env.BORDER }}&border_radius=12
+          path: profile/top-langs.svg
+          token: ${{ secrets.PROFILE_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Streak card
+        uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: >-
+            user=${{ github.repository_owner }}&background=${{ env.BG }}&border=${{ env.BORDER }}&stroke=660708&ring=${{ env.RING }}&fire=${{ env.RING }}&currStreakNum=F5F3F4&sideNums=F5F3F4&currStreakLabel=${{ env.TITLE }}&sideLabels=B1A7A6&dates=6C6C6C&border_radius=12&card_height=195
+          path: profile/streak.svg
+          token: ${{ secrets.PROFILE_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#E5383B&color_dots=#161A1D,#3D0A0F,#660708,#A4161A,#E5383B
+
+      - name: Commit refreshed cards
+        run: |
+          mkdir -p profile
+          cp dist/snake.svg profile/snake.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "chore(profile): refresh telemetry cards"
+          git push

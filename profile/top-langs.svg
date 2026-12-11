@@ -1,1 +1,281 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 140" width="1000" height="140" role="img" aria-label="top-langs card placeholder"><title>top-langs card placeholder</title><style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><defs><path id="m47" d="M237 0V614H46V730H554V614H363V0Z"/><path id="m15" d="M88 0V730H526V621H211V431H491V323H211V109H526V0Z"/><path id="m30" d="M103 0V730H228V116H538V0Z"/><path id="m31" d="M56 0V730H204L275 498Q286 463 293 434Q300 405 302 392Q304 405 311 434Q318 463 328 498L396 730H544V0H427V227Q427 277 430 336Q433 395 437 454Q441 513 446 566Q452 619 456 659L358 314H244L143 659Q148 621 153 570Q158 518 162 460Q167 401 170 341Q173 281 173 227V0Z"/><path id="m45" d="M76 0V730H307Q380 730 434 703Q487 676 517 628Q547 579 547 513Q547 441 510 386Q474 331 412 308L557 0H417L290 290H201V0ZM201 400H307Q360 400 390 429Q420 458 420 509Q420 561 390 590Q360 620 307 620H201Z"/><path id="m56" d="M237 0V265L23 730H154L268 477Q281 447 290 418Q299 389 302 373Q306 389 314 418Q323 447 336 477L447 730H577L363 265V0Z"/><path id="m54" d="M91 0 16 730H124L168 220Q170 203 172 178Q173 154 174 129Q176 104 176 85Q178 104 180 129Q182 154 184 178Q187 203 189 220L249 730H354L410 220Q413 203 416 178Q418 154 421 129Q424 104 426 85Q427 104 428 129Q429 154 430 178Q432 203 434 220L477 730H584L505 0H367L313 512Q311 531 308 556Q306 582 304 608Q302 633 301 651Q300 633 298 608Q295 582 293 556Q291 531 289 512L230 0Z"/><path id="m1" d="M35 0 219 730H380L565 0H437L397 177H203L163 0ZM226 279H374L330 475Q319 524 311 564Q303 603 300 621Q297 603 290 564Q282 524 270 476Z"/><path id="m23" d="M90 0V110H237V620H90V730H510V620H363V110H510V0Z"/><path id="m32" d="M72 0V730H225L428 140Q425 172 422 216Q418 259 416 304Q414 350 414 384V730H528V0H375L174 590Q176 561 179 520Q182 479 184 436Q186 393 186 357V0Z"/><path id="m21" d="M304 -10Q234 -10 182 16Q129 43 100 92Q72 140 72 206V524Q72 591 100 639Q129 687 182 714Q234 740 304 740Q375 740 426 714Q478 687 507 639Q536 591 536 524H410Q410 576 382 603Q355 630 304 630Q253 630 225 603Q197 576 197 525V206Q197 155 225 127Q253 99 304 99Q355 99 382 127Q410 155 410 206V280H286V388H536V206Q536 140 507 92Q478 43 426 16Q375 -10 304 -10Z"/><path id="m48" d="M300 -10Q193 -10 132 48Q72 107 72 208V730H198V209Q198 157 224 128Q250 99 300 99Q349 99 376 128Q402 157 402 209V730H528V208Q528 107 468 48Q408 -10 300 -10Z"/><path id="m42" d="M77 0V730H320Q393 730 448 702Q502 674 532 624Q562 573 562 505Q562 438 532 387Q501 336 447 308Q393 280 320 280H202V0ZM202 393H320Q372 393 404 424Q435 454 435 505Q435 557 404 587Q372 617 320 617H202Z"/><path id="M105" d="M111 0V550H199V445H220L191 380Q191 469 230 514Q268 560 344 560Q431 560 482 506Q534 451 534 358V325H444V350Q444 415 412 450Q381 484 323 484Q266 484 234 449Q201 414 201 350V0Z"/><path id="M109" d="M299 -10Q204 -10 147 46Q90 103 90 200V550H180V200Q180 138 212 104Q244 69 299 69Q355 69 388 104Q420 138 420 200V550H510V200Q510 103 452 46Q394 -10 299 -10Z"/><path id="M92" d="M92 0V550H182V445H201L182 424Q182 489 221 524Q260 560 329 560Q412 560 461 509Q510 458 510 370V0H420V360Q420 419 388 450Q357 482 303 482Q247 482 214 448Q182 414 182 350V0Z"/><path id="M108" d="M360 0Q289 0 250 38Q210 76 210 145V468H55V550H210V705H300V550H520V468H300V145Q300 82 360 82H510V0Z"/><path id="M79" d="M92 0V730H182V550V445H201L182 424Q182 489 221 524Q260 560 329 560Q412 560 461 509Q510 458 510 370V0H420V360Q420 419 388 452Q357 484 303 484Q247 484 214 449Q182 414 182 350V0Z"/><path id="M72" d="M300 -10Q235 -10 186 16Q138 42 112 90Q85 137 85 200V350Q85 414 112 461Q138 508 186 534Q235 560 300 560Q365 560 414 534Q462 508 488 461Q515 414 515 350V253H173V200Q173 135 206 100Q239 66 300 66Q352 66 384 84Q416 103 423 140H513Q504 71 446 30Q387 -10 300 -10ZM427 313V350Q427 415 394 450Q362 485 300 485Q239 485 206 450Q173 415 173 350V321H434Z"/><path id="M102" d="M92 -180V550H182V445H200L182 424Q182 487 224 524Q265 560 333 560Q416 560 466 506Q515 451 515 356V195Q515 132 492 86Q470 40 430 15Q389 -10 333 -10Q266 -10 224 27Q182 64 182 126L200 105H180L182 -20V-180ZM303 68Q360 68 392 102Q425 136 425 200V350Q425 414 392 448Q360 482 303 482Q248 482 215 447Q182 412 182 350V200Q182 138 215 103Q248 68 303 68Z"/><path id="M94" d="M300 -8Q234 -8 186 17Q138 42 112 90Q85 137 85 202V348Q85 414 112 461Q138 508 186 533Q234 558 300 558Q366 558 414 533Q462 508 488 461Q515 414 515 349V202Q515 137 488 90Q462 42 414 17Q366 -8 300 -8ZM300 72Q359 72 392 105Q425 138 425 202V348Q425 412 392 445Q359 478 300 478Q242 478 208 445Q175 412 175 348V202Q175 138 208 105Q242 72 300 72Z"/><path id="M77" d="M220 0V413H60V495H220V590Q220 655 261 692Q302 730 374 730H535V648H374Q343 648 326 634Q310 619 310 590V495H535V413H310V0Z"/><path id="M80" d="M85 0V82H280V468H110V550H370V82H555V0ZM315 649Q282 649 263 666Q244 683 244 712Q244 742 263 760Q282 777 315 777Q348 777 367 760Q386 742 386 712Q386 683 367 666Q348 649 315 649Z"/><path id="M90" d="M375 0Q327 0 291 19Q255 38 235 73Q215 108 215 155V648H30V730H305V155Q305 121 324 102Q343 82 375 82H550V0Z"/><path id="M163" d="M140 290V370H460V290Z"/><path id="M91" d="M66 0V550H145V484H163L149 460Q149 506 174 533Q198 560 240 560Q286 560 311 526Q336 492 336 430L309 484H351L332 460Q332 506 358 533Q383 560 425 560Q477 560 506 521Q534 482 534 418V0H451V419Q451 453 436 472Q422 491 394 491Q367 491 352 472Q336 454 336 420V0H264V419Q264 454 248 472Q233 491 205 491Q177 491 163 472Q149 454 149 420V0Z"/><path id="M117" d="M178 -180 259 34 55 550H155L283 210Q290 193 296 170Q302 146 306 130Q310 146 316 170Q322 193 328 210L448 550H545L274 -180Z"/><path id="M115" d="M123 0 35 550H115L170 160Q173 138 176 112Q180 87 182 70Q184 87 188 112Q193 138 196 160L257 550H343L404 160Q407 138 412 112Q416 87 418 70Q420 87 424 112Q429 138 432 160L489 550H565L473 0H374L315 380Q311 408 306 436Q301 464 299 480Q297 464 293 436Q289 408 284 380L222 0Z"/><path id="M89" d="M95 0V730H185V323H291L451 550H554L369 288L557 0H452L292 245H185V0Z"/><path id="M68" d="M304 -10Q238 -10 188 15Q139 40 112 88Q85 135 85 200V350Q85 416 112 463Q139 510 188 535Q238 560 304 560Q399 560 457 509Q515 458 518 370H428Q425 423 392 452Q360 480 304 480Q245 480 210 446Q175 413 175 351V200Q175 138 210 104Q245 70 304 70Q360 70 392 99Q425 128 428 180H518Q515 92 457 41Q399 -10 304 -10Z"/></defs><rect x="0.5" y="0.5" width="999" height="139" rx="12" fill="#0b090a" stroke="#3d0a0f"/><g fill="#e5383b" transform="matrix(0.012 0 0 -0.012 413.8 66.0)"><use href="#m47" x="0"/><use href="#m15" x="725"/><use href="#m30" x="1450"/><use href="#m15" x="2175"/><use href="#m31" x="2900"/><use href="#m15" x="3625"/><use href="#m47" x="4350"/><use href="#m45" x="5075"/><use href="#m56" x="5800"/><use href="#m54" x="7250"/><use href="#m1" x="7975"/><use href="#m45" x="8700"/><use href="#m31" x="9425"/><use href="#m23" x="10150"/><use href="#m32" x="10875"/><use href="#m21" x="11600"/><use href="#m48" x="13050"/><use href="#m42" x="13775"/></g><g fill="#6c6c6c" transform="matrix(0.0105 0 0 -0.0105 377.1 86.0)"><use href="#M105" x="0"/><use href="#M109" x="600"/><use href="#M92" x="1200"/><use href="#M108" x="2400"/><use href="#M79" x="3000"/><use href="#M72" x="3600"/><use href="#M102" x="4800"/><use href="#M105" x="5400"/><use href="#M94" x="6000"/><use href="#M77" x="6600"/><use href="#M80" x="7200"/><use href="#M90" x="7800"/><use href="#M72" x="8400"/><use href="#M163" x="9000"/><use href="#M108" x="9600"/><use href="#M72" x="10200"/><use href="#M90" x="10800"/><use href="#M72" x="11400"/><use href="#M91" x="12000"/><use href="#M72" x="12600"/><use href="#M108" x="13200"/><use href="#M105" x="13800"/><use href="#M117" x="14400"/><use href="#M115" x="15600"/><use href="#M94" x="16200"/><use href="#M105" x="16800"/><use href="#M89" x="17400"/><use href="#M77" x="18000"/><use href="#M90" x="18600"/><use href="#M94" x="19200"/><use href="#M115" x="19800"/><use href="#M94" x="21000"/><use href="#M92" x="21600"/><use href="#M68" x="22200"/><use href="#M72" x="22800"/></g></svg>
+
+      <svg
+        width="1000"
+        height="190"
+        viewBox="0 0 1000 190"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-labelledby="descId"
+      >
+        <title id="titleId"></title>
+        <desc id="descId"></desc>
+        <style>
+          .header {
+            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+            fill: #E5383B;
+            animation: fadeInAnimation 0.8s ease-in-out forwards;
+          }
+          @supports(-moz-appearance: auto) {
+            /* Selector detects Firefox */
+            .header { font-size: 15.5px; }
+          }
+          
+    @keyframes slideInAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: calc(100%-100px);
+      }
+    }
+    @keyframes growWidthAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+    .stat {
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #D3D3D3;
+    }
+    @supports(-moz-appearance: auto) {
+      /* Selector detects Firefox */
+      .stat { font-size:12px; }
+    }
+    .bold { font-weight: 700 }
+    .lang-name {
+      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #D3D3D3;
+    }
+    .stagger {
+      opacity: 0;
+      animation: fadeInAnimation 0.3s ease-in-out forwards;
+    }
+    #rect-mask rect{
+      animation: slideInAnimation 1s ease-in-out forwards;
+    }
+    .lang-progress{
+      animation: growWidthAnimation 0.6s ease-in-out forwards;
+    }
+    .progress-background { fill: #ddd; }
+    
+          
+
+          
+      /* Animations */
+      @keyframes scaleInAnimation {
+        from {
+          transform: translate(-5px, 5px) scale(0);
+        }
+        to {
+          transform: translate(-5px, 5px) scale(1);
+        }
+      }
+      @keyframes fadeInAnimation {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+    
+          
+        </style>
+
+        
+        <defs>
+          
+          
+        </defs>
+        
+
+        <rect
+          data-testid="card-bg"
+          class="card-bg"
+          x="0.5"
+          y="0.5"
+          rx="12"
+          height="99%"
+          stroke="#3D0A0F"
+          width="999"
+          fill="#0B090A"
+          stroke-opacity="1"
+        />
+
+        
+      <g
+        data-testid="card-title"
+        transform="translate(25, 35)"
+      >
+        <g transform="translate(0, 0)">
+      <text
+        x="0"
+        y="0"
+        class="header"
+        data-testid="header"
+      >Most Used Languages</text>
+    </g>
+      </g>
+    
+
+        <g
+          data-testid="main-card-body"
+          transform="translate(0, 55)"
+        >
+          
+    <svg data-testid="lang-items" x="25">
+      
+  
+      <mask id="rect-mask">
+          <rect x="0" y="0" width="950" height="8" fill="white" rx="5"/>
+        </mask>
+        
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="0"
+          y="0"
+          width="592.99"
+          height="8"
+          fill="#3572A5"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="592.99"
+          y="0"
+          width="158.86"
+          height="8"
+          fill="#f1e05a"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="751.85"
+          y="0"
+          width="107.14"
+          height="8"
+          fill="#663399"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="858.99"
+          y="0"
+          width="55.81"
+          height="8"
+          fill="#f34b7d"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="914.8"
+          y="0"
+          width="17.09"
+          height="8"
+          fill="#e34c26"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="931.89"
+          y="0"
+          width="18.58"
+          height="8"
+          fill="#012456"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="940.47"
+          y="0"
+          width="17.27"
+          height="8"
+          fill="#89e051"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="947.74"
+          y="0"
+          width="12.26"
+          height="8"
+          fill="#ef7a08"
+        />
+      
+      
+    <g transform="translate(0, 25)">
+      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
+    <g class="stagger" style="animation-delay: 450ms">
+      <circle cx="5" cy="6" r="5" fill="#3572A5" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Python 62.42%
+      </text>
+    </g>
+  </g><g transform="translate(0, 25)">
+    <g class="stagger" style="animation-delay: 600ms">
+      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        JavaScript 16.72%
+      </text>
+    </g>
+  </g><g transform="translate(0, 50)">
+    <g class="stagger" style="animation-delay: 750ms">
+      <circle cx="5" cy="6" r="5" fill="#663399" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        CSS 11.28%
+      </text>
+    </g>
+  </g><g transform="translate(0, 75)">
+    <g class="stagger" style="animation-delay: 900ms">
+      <circle cx="5" cy="6" r="5" fill="#f34b7d" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        C++ 5.87%
+      </text>
+    </g>
+  </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
+    <g class="stagger" style="animation-delay: 450ms">
+      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        HTML 1.80%
+      </text>
+    </g>
+  </g><g transform="translate(0, 25)">
+    <g class="stagger" style="animation-delay: 600ms">
+      <circle cx="5" cy="6" r="5" fill="#012456" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        PowerShell 0.90%
+      </text>
+    </g>
+  </g><g transform="translate(0, 50)">
+    <g class="stagger" style="animation-delay: 750ms">
+      <circle cx="5" cy="6" r="5" fill="#89e051" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Shell 0.76%
+      </text>
+    </g>
+  </g><g transform="translate(0, 75)">
+    <g class="stagger" style="animation-delay: 900ms">
+      <circle cx="5" cy="6" r="5" fill="#ef7a08" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        OCaml 0.24%
+      </text>
+    </g>
+  </g></g>
+    </g>
+  
+    </svg>
+  
+        </g>
+      </svg>
+    
